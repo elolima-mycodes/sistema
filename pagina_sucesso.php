@@ -1,5 +1,6 @@
 <?php
 session_start();
+require_once './config/database.php';
 ?>
 
 <!DOCTYPE html>
@@ -11,6 +12,6 @@ session_start();
 </head>
 <body>
     <h1>Login realizado com sucesso!</h1>
-    <p>Bem-vindo</p>
+    <p class="text-white-50 me-3 small d-none d-md-inline">Olá, usuário</p>
 </body>
 </html>
